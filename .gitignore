@@ -22,7 +22,7 @@ datasets/
 *.zip
 
 # Videos
-*.mp4
+
 *.avi
 *.mov
 
@@ -45,3 +45,4 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.bak
+
