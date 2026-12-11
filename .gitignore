@@ -1,0 +1,47 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# YOLO model weights
+*.pt
+*.onnx
+*.engine
+
+# Datasets and large files
+datasets/
+*.zip
+
+# Videos
+*.mp4
+*.avi
+*.mov
+
+# Generated images
+runs/
+outputs/
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+
+# VS Code settings (optional)
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
