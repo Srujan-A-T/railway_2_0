@@ -13,7 +13,7 @@ env/
 .ipynb_checkpoints/
 
 # YOLO model weights
-*.pt
+
 *.onnx
 *.engine
 
